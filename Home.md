@@ -1,6 +1,6 @@
 # maDMPs ontology
 
-As part of the machine-actionable DMPs (maDMPs) project we have begun loading data from various systems (see the `lib/services/` directory for a list) into a graph database. The purpose of this exercise is to explore relationships between data from these disparate systems and expose opportunities to connect and share information.
+As part of the machine-actionable DMPs (maDMPs) project we are loading data from various systems (see the `lib/services/` directory for a list) into a graph database. The purpose of this exercise is to explore relationships between data from these disparate systems and expose opportunities to connect and share information.
 
 ## Technology and terminology
 
